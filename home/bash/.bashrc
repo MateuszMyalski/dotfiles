@@ -32,6 +32,7 @@ alias cdtmp='cd $(ctmp | grep -o "/tmp/.*")'
 alias dcu="docker compose up"
 alias dcd="docker compose down"
 alias dcr="docker compose restart"
+alias dcrr="docker compose down && docker compose up"
 alias dexti="docker exec -ti"
 
 [ -f ~/.env ] && source ~/.env
