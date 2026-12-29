@@ -44,4 +44,3 @@ alias dexti="docker exec -ti"
 [ -f ~/.cargo/env ] && source ~/.cargo/env
 
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$HOME/Workspaces/uemacs:$PATH"
